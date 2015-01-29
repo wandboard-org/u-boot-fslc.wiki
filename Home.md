@@ -1,8 +1,10 @@
 This version of u-boot supports SPL and dynamically loads dtb(device tree blob) for imx6Q/imx6DL/imx6solo
 
+
 Build u-boot:
 
 make wandboard_spl_defconfig
+
 make
 
 Flash u-boot to SD card:
