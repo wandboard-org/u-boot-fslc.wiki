@@ -8,5 +8,6 @@ make
 Flash u-boot to SD card:
 
 sudo dd if=SPL of=/dev/sdX bs=1k seek=1 oflag=dsync
+
 Create FAT partition in first partition of SD card.
 Then, copy u-boot.img, zImage and dtb file to FAT partition. 
